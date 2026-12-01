@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Side Navigation Bar</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .side-nav {
+            height: 100%;
+            width: 180px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: green;
+            padding-top: 20px;
+        }
+
+        .side-nav a {
+            display: block;
+            text-decoration: none;
+            padding: 15px;
+            color: white;
+        }
+
+        .side-nav a:hover {
+            background-color: darkgreen;
+            color: red;
+        }
+
+        .main {
+            margin-left: 200px;
+            padding: 20px;
+        }
+
+        .content {
+            display: none;
+        }
+
+        .content.active {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="side-nav">
+        <a href="#" onclick="showSection('about')">About Us</a>
+
+        <a href="#" onclick="showSection('department')">Department</a>
+
+        <a href="#" onclick="showSection('vision')">Vision</a>
+
+        <a href="#" onclick="showSection('mission')">Mission</a>
+
+        <a href="#" onclick="showSection('contact')">Contact Us</a>
+    </div>
+
+    <div class="main">
+
+        <h1>KMCT College</h1>
+
+        <div id="about" class="content active">
+            <h2>About Us</h2>
+            <p>
+                The KMCT Group of Institutions
+                (Kunhitharuvai Memorial Charitable Trust)
+                is a major educational and healthcare hub
+                founded in 1994 by Dr. K. Moidu in
+                Kozhikode, Kerala, India.
+            </p>
+        </div>
+
+        <div id="department" class="content">
+            <h2>Department</h2>
+            <p>
+                Our department provides quality education
+                and helps students develop technical skills.
+            </p>
+        </div>
+
+        <div id="vision" class="content">
+            <h2>Vision</h2>
+            <p>
+                To become a centre of excellence in
+                education and research.
+            </p>
+        </div>
+
+        <div id="mission" class="content">
+            <h2>Mission</h2>
+            <p>
+                To provide quality education and develop
+                skilled and responsible professionals.
+            </p>
+        </div>
+
+        <div id="contact" class="content">
+            <h2>Contact Us</h2>
+            <p>Email: example@gmail.com</p>
+        </div>
+
+    </div>
+
+    <script>
+        function showSection(sectionId) {
+
+            // Hide all sections
+            let sections = document.querySelectorAll(".content");
+
+            sections.forEach(function(section) {
+                section.classList.remove("active");
+            });
+
+            // Display selected section
+            document.getElementById(sectionId)
+                .classList.add("active");
+        }
+    </script>
+
+</body>
+</html>
+

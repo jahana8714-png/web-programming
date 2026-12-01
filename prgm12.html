@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Change Background Colour</title>
+
+    <script>
+        function changecolor() {
+
+            let btn = document.getElementById("btn");
+
+       
+            btn.addEventListener("click", function() {
+                document.body.style.backgroundColor = "red";
+            });
+
+        
+            btn.addEventListener("dblclick", function() {
+                document.body.style.backgroundColor = "green";
+            });
+        }
+    </script>
+</head>
+
+<body onload="changecolor()">
+
+    <h2>Change Background Colour</h2>
+
+    <button id="btn">Change Background Colour</button>
+
+</body>
+</html>
+
+
+
